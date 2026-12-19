@@ -2,5 +2,6 @@
 
 Финальная защита учебного проекта «Купи сейчас, заплати потом». Покупки и платежи в демо виртуальные.
 
-- [Открыть командную презентацию Chetvert-Slides.pdf](Chetvert-Slides.pdf)
+- [Смотреть презентацию на весь экран](https://marysauzumaki.github.io/bnplhack/)
+- [Открыть командный PDF на GitHub](Chetvert-Slides.pdf)
 - [Скачать отдельное демо-видео](demo.mp4?raw=true)
